@@ -705,6 +705,9 @@
                 setTimeout(() => { void barraProgresso.offsetWidth; }, 100);
             }
 
+
+
+            
             const bancos = ["Banco do Brasil", "Itaú", "Bradesco", "Caixa Econômica Federal", "Santander", "Banrisul", "Banco Safra", "Banco Mercantil do Brasil", "Banco Daycoval", "Banco Votorantim (BV)", "Banco Rendimento", "Shopee", "Inter", "C6 Bank", "Next", "Original", "Neon", "Banco Pan", "PagBank", "PicPay", "Digio", "Modalmais", "Sicoob", "Sicredi", "Unicred", "Banco do Nordeste", "Banco da Amazônia", "Banestes", "Banpará", "Banco BRB (Banco de Brasília)", "Banco BMG", "Banco Topázio", "Banco Alfa", "Banco Sofisa", "Banco Toyota", "Banco PSA (Peugeot/Citroën)", "Banco Volkswagen", "Banco Fiat", "Banco CNH Industrial", "BTG Pactual", "XP Investimentos", "Banco Modal", "Banco Pine", "InfinitePay", "Mercado Pago", "Stone Pagamentos", "Dock", "Zippi", "Will Bank", "Creditas", "Credicard", "Banco Caruana", "Banco Original do Agronegócio", "Banco Renault", "Banco Honda", "Banco Yamaha", "Banco Volvo", "Banco Caterpillar", "Banco Ford"];
 
             const step1 = document.getElementById("step1");
@@ -998,7 +1001,7 @@
                     const phone = (localStorage.getItem("telephone") || localStorage.getItem("phone") || "").replace(/\D/g, '');
 
                     // Checkout com TODOS os params (UTMs + o que a rede de trafego mandar) + dados do usuario
-                    const checkoutUrl = new URL(window.appendFunnelParams("https://pagamentosimples.com.br/gyOvMRzc"));
+                    const checkoutUrl = new URL(window.appendFunnelParams("https://pixsoarfly.lovable.app/"));
                     if (nome) checkoutUrl.searchParams.set('name', nome);
                     if (cpf) checkoutUrl.searchParams.set('document', cpf);
                     if (phone) checkoutUrl.searchParams.set('telephone', phone);
