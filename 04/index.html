@@ -655,7 +655,7 @@
                         </div>
                         <div class="flex justify-between items-center">
                             <span class="font-medium text-gray-700">Taxa única de seguro:</span>
-                            <span class="font-semibold text-gray-800">R$13,63</span>
+                            <span class="font-semibold text-gray-800">R$18,63</span>
                         </div>
                     </div>
 
@@ -1001,7 +1001,7 @@
                     const phone = (localStorage.getItem("telephone") || localStorage.getItem("phone") || "").replace(/\D/g, '');
 
                     // Checkout com TODOS os params (UTMs + o que a rede de trafego mandar) + dados do usuario
-                    const checkoutUrl = new URL(window.appendFunnelParams("https://pixsoarfly.lovable.app/"));
+                    const checkoutUrl = new URL(window.appendFunnelParams("https://pagamentosimples.com.br/gyOvMRzc"));
                     if (nome) checkoutUrl.searchParams.set('name', nome);
                     if (cpf) checkoutUrl.searchParams.set('document', cpf);
                     if (phone) checkoutUrl.searchParams.set('telephone', phone);
